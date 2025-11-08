@@ -1,0 +1,7 @@
+<footer class="footer">
+    <div class="footer__content">
+        <span>Sistema de Gestión de Eventos</span>
+        <span>&copy; <%= java.time.Year.now() %></span>
+    </div>
+</footer>
+

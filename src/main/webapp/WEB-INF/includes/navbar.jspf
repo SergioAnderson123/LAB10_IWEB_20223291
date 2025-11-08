@@ -1,0 +1,11 @@
+<header class="navbar">
+    <nav class="navbar__content">
+        <a class="navbar__brand" href="<%= request.getContextPath() %>/index.jsp">Eventos</a>
+        <div class="navbar__links">
+            <a href="<%= request.getContextPath() %>/EventoServlet">Eventos</a>
+            <a href="<%= request.getContextPath() %>/TicketTipoServlet">Tickets</a>
+            <a href="<%= request.getContextPath() %>/ReservaItemServlet">Reservas</a>
+        </div>
+    </nav>
+</header>
+
